@@ -142,7 +142,7 @@ function loadConfig() {
       dailyActivityConfig.maxUsdtSwapAmount = Number(config.maxUsdtSwapAmount) || 0.003;
       dailyActivityConfig.minCashSwapAmount = Number(config.minCashSwapAmount) || 0.001;
       dailyActivityConfig.maxCashSwapAmount = Number(config.maxCashSwapAmount) || 0.003;
-      addLog(`Loaded config: Auto Send PHRS = ${dailyActivityConfig.sendPhrsRepetitions}, Min Amount = ${dailyActivityConfig.minSendAmount}, Max Amount = ${dailyActivityConfig.maxSendAmount}, Auto Swap = ${dailyActivityConfig.swapRepetitions}, Min USDT Swap = ${dailyActivityConfig.minUsdtSwapAmount}, Max USDT Swap = ${dailyActivityConfig.maxUsdtSwapAmount}, Min CASH+ Swap = ${dailyActivityConfig.minCashSwapAmount}, Max CASH+ Swap = ${dailyActivityConfig.maxCashSwapAmount}`, "success");
+      addLog(`Loaded config Successfully`, "success");
     } else {
       addLog("No config file found, using default settings.", "info");
     }
@@ -1937,5 +1937,6 @@ setTimeout(() => {
   adjustLayout();
   screen.on("resize", adjustLayout);
 }, 100);
+
 
 initialize();
